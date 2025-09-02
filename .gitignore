@@ -11,9 +11,6 @@ lerna-debug.log*
 node_modules/
 src/server/node_modules/
 
-# Build output
-dist/
-dist-ssr/
 
 # Do NOT ignore dist inside server (important for Render)
 !src/server/dist/
