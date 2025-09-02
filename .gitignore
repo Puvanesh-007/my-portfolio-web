@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+src/server/node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Do NOT ignore dist inside server (important for Render)
+!src/server/dist/
+
+# Local environment files
+.env
+*.local
+
+# OS and IDE files
+.DS_Store
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Optional: Lockfiles (if not using all)
+# yarn.lock
+# package-lock.json
+# pnpm-lock.yaml
